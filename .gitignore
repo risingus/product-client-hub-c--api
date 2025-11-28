@@ -1,0 +1,78 @@
+## Build artifacts
+bin/
+obj/
+out/
+[Aa]rtifacts/
+
+## Visual Studio / Rider
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+*.rsuser
+.vs/
+.idea/
+.ReSharper*/
+*.[Rr]ider/
+
+## Logs
+*.log
+
+## ASP.NET Core
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+appsettings.*.dev.json
+Properties/launchSettings.json
+
+## NuGet
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+## Dotnet tools
+*.dotnet/
+tools/
+
+## Cache
+*.cache
+*.tmp
+*.temp
+*.pid
+*.seed
+*.swp
+
+## Generated files
+Generated/
+**/Migrations/*Designer.cs
+**/Migrations/*Snapshot.cs
+
+## Publish outputs
+publish/
+dist/
+wwwroot/
+
+## Env files
+.env
+.env.*
+
+## Rider / JetBrains
+.idea/
+*.DotSettings.user
+
+## VS Code
+.vscode/*  
+!.vscode/settings.json  
+!.vscode/tasks.json  
+!.vscode/launch.json  
+!.vscode/extensions.json  
+
+## Docker
+docker-data/
+docker-compose.override.yml
+
+## OS files
+.DS_Store
+Thumbs.db
+
